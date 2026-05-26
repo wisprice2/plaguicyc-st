@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto y Ubicación | Plaguicyc ST - Cobertura en el Gran Concepción</title>
+    <meta name="description" content="Contáctenos y conozca nuestras zonas de cobertura y ubicación en Talcahuano. Cotice en línea control de plagas y sanitización para la intercomuna.">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Contacto y Ubicación | Plaguicyc ST">
+    <meta property="og:description" content="Contáctenos y conozca nuestras zonas de cobertura y ubicación en Asturias 1726, Talcahuano. Cobertura en todo el Gran Concepción.">
+    <meta property="og:url" content="https://plaguicyc-st-87oer9c.gamma.site/contacto.html">
+    <meta property="og:image" content="https://scontent.fccp1-1.fna.fbcdn.net/v/t39.30808-1/283572386_152393100679928_2119544386534160940_n.jpg">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="logo.png">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ocean: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            500: '#0ea5e9',
+                            600: '#0284c7',
+                            800: '#075985',
+                            900: '#0c4a6e',
+                            950: '#082f49',
+                        },
+                        cyan: {
+                            400: '#22d3ee',
+                            500: '#06b6d4',
+                            600: '#0891b2',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-15px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Google Fonts (Plus Jakarta Sans) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Styles for Custom Accents & Animations -->
+    <style>
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f0f9ff; }
+        ::-webkit-scrollbar-thumb { background: #0ea5e9; border-radius: 100px; }
+        ::-webkit-scrollbar-thumb:hover { background: #0284c7; }
+        #mobile-menu { transition: max-height 0.4s ease-in-out, opacity 0.3s ease-in-out; overflow: hidden; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans antialiased selection:bg-cyan-500 selection:text-white pt-20">
+
+    <!-- Header / Navegación Transparente -->
+    <header class="fixed w-full top-0 z-50 glass-panel shadow-sm transition-all duration-300 bg-white/90" id="main-header">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-3 group">
+                <img class="h-12 w-auto object-contain rounded-lg transition-transform group-hover:scale-105" src="logo.png" alt="Plaguicyc ST Logo">
+                <div class="hidden sm:block">
+                    <span class="text-xl font-extrabold tracking-tight text-ocean-950 block">PLAGUICYC <span class="text-cyan-600">ST</span></span>
+                    <span class="text-[9px] uppercase tracking-widest text-ocean-600 font-bold block">Higiene Ambiental Profesional</span>
+                </div>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-8 text-sm font-bold text-ocean-900">
+                <a href="index.html" class="hover:text-cyan-600 transition-colors">Inicio</a>
+                <a href="quienes_somos.html" class="hover:text-cyan-600 transition-colors">Nosotros</a>
+                <a href="index.html#servicios" class="hover:text-cyan-600 transition-colors">Servicios</a>
+                <a href="contacto.html" class="text-cyan-600">Contacto</a>
+                <a href="#cotizar" class="bg-ocean-900 hover:bg-ocean-800 text-white px-6 py-2.5 rounded-full shadow-lg transition-all hover:-translate-y-0.5">Cotizar Ahora</a>
+            </nav>
+
+            <button id="mobile-menu-btn" class="md:hidden p-2 text-ocean-900 focus:outline-none" aria-label="Abrir Menú">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" id="menu-icon-open">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+                <svg class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24" id="menu-icon-close">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                </svg>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 px-4 py-4 shadow-xl absolute w-full left-0">
+            <div class="flex flex-col space-y-2">
+                <a href="index.html" class="p-3 rounded-lg text-ocean-900 font-bold hover:bg-gray-50">Inicio</a>
+                <a href="quienes_somos.html" class="p-3 rounded-lg text-ocean-900 font-bold hover:bg-gray-50">Nosotros</a>
+                <a href="index.html#servicios" class="p-3 rounded-lg text-ocean-900 font-bold hover:bg-gray-50">Servicios</a>
+                <a href="contacto.html" class="p-3 rounded-lg text-cyan-600 bg-cyan-50 font-bold">Contacto</a>
+                <a href="#cotizar" class="mt-4 text-center bg-ocean-900 text-white p-3 rounded-xl font-bold shadow-md">Cotizar Ahora</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero de Página -->
+    <section class="bg-ocean-950 text-white py-24 relative overflow-hidden">
+        <div class="absolute inset-0">
+            <div class="absolute -bottom-[50%] -right-[10%] w-[70%] h-[150%] bg-ocean-800 rounded-full blur-[150px] opacity-40"></div>
+            <div class="absolute top-[20%] -left-[20%] w-[60%] h-[120%] bg-cyan-900 rounded-full blur-[120px] opacity-30"></div>
+        </div>
+        <div class="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
+            <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 text-cyan-300 text-xs font-bold border border-white/20 uppercase tracking-widest">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                Estamos Cerca de Ti
+            </span>
+            <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight text-white leading-tight">
+                Ubicación y <br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-400">Zonas de Cobertura</span>
+            </h1>
+            <p class="text-lg text-ocean-100 max-w-2xl mx-auto font-medium">
+                Consulte nuestras zonas de servicio y comuníquese directo con nuestro departamento técnico para una asistencia rápida.
+            </p>
+        </div>
+    </section>
+
+    <!-- Map & Contact Info -->
+    <section class="py-24 bg-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start reveal">
+                
+                <!-- Contact Info -->
+                <div class="space-y-8">
+                    <div class="space-y-4">
+                        <h2 class="text-3xl font-extrabold text-ocean-950">Información Directa</h2>
+                        <p class="text-gray-600">
+                            Nuestra base logística principal está ubicada estratégicamente para movilizar cuadrillas rápidamente ante urgencias sanitarias o servicios agendados en todo el Gran Concepción.
+                        </p>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-4 p-6 bg-gray-50 border border-gray-100 rounded-3xl hover:shadow-md transition-shadow">
+                            <div class="w-12 h-12 rounded-full bg-cyan-100 text-cyan-600 flex items-center justify-center">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                            </div>
+                            <div>
+                                <p class="text-xs font-bold text-ocean-600 uppercase tracking-widest">Llamadas y WhatsApp</p>
+                                <a href="https://wa.me/56932753621" class="text-xl font-bold text-ocean-950 hover:text-cyan-600 transition-colors">+56 9 3275 3621</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-4 p-6 bg-gray-50 border border-gray-100 rounded-3xl hover:shadow-md transition-shadow">
+                            <div class="w-12 h-12 rounded-full bg-cyan-100 text-cyan-600 flex items-center justify-center">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            </div>
+                            <div>
+                                <p class="text-xs font-bold text-ocean-600 uppercase tracking-widest">Dirección Comercial</p>
+                                <p class="text-lg font-bold text-ocean-950">Asturias 1726, Talcahuano</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-6 border-t border-gray-100">
+                        <h3 class="text-lg font-bold text-ocean-950 mb-4">Comunas con Cobertura Inmediata</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-4 py-2 rounded-full bg-ocean-50 text-ocean-800 text-sm font-semibold border border-ocean-100">Talcahuano</span>
+                            <span class="px-4 py-2 rounded-full bg-ocean-50 text-ocean-800 text-sm font-semibold border border-ocean-100">Concepción</span>
+                            <span class="px-4 py-2 rounded-full bg-ocean-50 text-ocean-800 text-sm font-semibold border border-ocean-100">Hualpén</span>
+                            <span class="px-4 py-2 rounded-full bg-ocean-50 text-ocean-800 text-sm font-semibold border border-ocean-100">San Pedro de la Paz</span>
+                            <span class="px-4 py-2 rounded-full bg-ocean-50 text-ocean-800 text-sm font-semibold border border-ocean-100">Chiguayante</span>
+                            <span class="px-4 py-2 rounded-full bg-ocean-50 text-ocean-800 text-sm font-semibold border border-ocean-100">Penco / Coronel</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Google Maps -->
+                <div class="h-full min-h-[400px] rounded-[3rem] overflow-hidden shadow-2xl border-4 border-white relative reveal">
+                    <iframe 
+                        class="w-full h-full absolute inset-0" 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3195.452601750275!2d-73.11874288471052!3d-36.72605337996387!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x9b0331d7dd533b5e!2sPLAGUICYC%20S.T.!5e0!3m2!1ses!2scl!4v1684784260370!5m2!1ses!2scl" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        style="filter: contrast(1.1) saturate(1.2);">
+                    </iframe>
+                    <div class="absolute bottom-6 left-6 right-6 glass-panel p-4 rounded-2xl flex justify-between items-center shadow-lg">
+                        <div>
+                            <p class="font-bold text-ocean-950 text-sm">PLAGUICYC S.T.</p>
+                            <p class="text-xs text-gray-600">Asturias 1726, Talcahuano</p>
+                        </div>
+                        <a href="https://www.google.com/maps/place/PLAGUICYC+S.T./data=!4m2!3m1!1s0x0:0x9b0331d7dd533b5e?sa=X" target="_blank" rel="noopener noreferrer" class="bg-cyan-500 text-white px-4 py-2 rounded-xl text-xs font-bold hover:bg-cyan-600 transition-colors">Cómo llegar</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Cotizador Section (Matched with Index) -->
+    <section id="cotizar" class="py-24 bg-gray-50 border-t border-gray-100">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+            <div class="text-center mb-12">
+                <span class="text-cyan-600 font-bold tracking-widest uppercase text-sm">Solicitud Rápida</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-ocean-950 mt-2">Cotizador Directo</h2>
+                <p class="text-gray-600 mt-4">La solicitud será enviada de manera inmediata a nuestro WhatsApp corporativo.</p>
+            </div>
+
+            <form id="quote-form" class="bg-white p-8 md:p-12 rounded-[3rem] shadow-xl border border-gray-100 space-y-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="space-y-2">
+                        <label class="text-sm font-bold text-ocean-900 block">Nombre / Empresa</label>
+                        <input type="text" id="form-name" required class="w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-cyan-500 transition-all focus:bg-white" placeholder="Ej: Condominio Las Camelias">
+                    </div>
+                    <div class="space-y-2">
+                        <label class="text-sm font-bold text-ocean-900 block">WhatsApp de Contacto</label>
+                        <input type="tel" id="form-phone" required class="w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-cyan-500 transition-all focus:bg-white" placeholder="+56 9...">
+                    </div>
+                    <div class="space-y-2">
+                        <label class="text-sm font-bold text-ocean-900 block">Servicio Necesario</label>
+                        <select id="form-service" required class="w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-cyan-500 transition-all focus:bg-white text-gray-700">
+                            <option value="Desinsectación General">Desinsectación General (SEREMI)</option>
+                            <option value="Control de Cucarachas">Control Especializado de Cucarachas</option>
+                            <option value="Control de Palomas">Control de Palomas (Autorizado SAG)</option>
+                            <option value="Redes Antipalomas">Instalación de Redes Antipalomas</option>
+                            <option value="Sanitización Estanques">Sanitización Estanques de Agua Potable</option>
+                        </select>
+                    </div>
+                    <div class="space-y-2">
+                        <label class="text-sm font-bold text-ocean-900 block">Tipo de Recinto</label>
+                        <select id="form-sector" required class="w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-cyan-500 transition-all focus:bg-white text-gray-700">
+                            <option value="Casa Habitacional">Casa Habitacional</option>
+                            <option value="Condominio">Condominio / Edificio</option>
+                            <option value="Comercio">Comercio / Restaurante</option>
+                            <option value="Industria">Industrial / Bodega</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="space-y-2">
+                    <label class="text-sm font-bold text-ocean-900 block">Detalles del Inmueble o Plaga</label>
+                    <textarea id="form-details" rows="3" class="w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-cyan-500 transition-all focus:bg-white" placeholder="Superficie aproximada en m², nivel de urgencia..."></textarea>
+                </div>
+                <button type="submit" class="w-full bg-ocean-900 hover:bg-ocean-800 text-white font-bold py-4 rounded-xl shadow-lg hover:shadow-xl transition-all transform active:scale-[0.98]">
+                    Generar Solicitud y Hablar por WhatsApp
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-ocean-950 border-t border-white/10 text-ocean-300 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <span class="text-xl font-extrabold text-white">PLAGUICYC <span class="text-cyan-500">ST</span></span>
+                    <p class="text-sm mt-4 max-w-xs">Higiene ambiental profesional en Talcahuano y Gran Concepción. Control seguro, garantizado y ecológico.</p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">Navegación rápida</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="index.html" class="hover:text-cyan-400 transition-colors">Inicio</a></li>
+                        <li><a href="index.html#servicios" class="hover:text-cyan-400 transition-colors">Servicios</a></li>
+                        <li><a href="contacto.html" class="hover:text-cyan-400 transition-colors">Contacto</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">Contacto</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-cyan-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg> Asturias 1726, Talcahuano</li>
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-cyan-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg> +56 9 3275 3621</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm">
+                <p>&copy; 2026 Plaguicyc ST. Todos los derechos reservados.</p>
+                <a href="https://www.facebook.com/profile.php?id=100077009994894" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-400">Facebook</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        const iconOpen = document.getElementById('menu-icon-open');
+        const iconClose = document.getElementById('menu-icon-close');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+            iconOpen.classList.toggle('hidden');
+            iconClose.classList.toggle('hidden');
+        });
+
+        // Formulario a WhatsApp
+        document.getElementById('quote-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('form-name').value;
+            const phone = document.getElementById('form-phone').value;
+            const service = document.getElementById('form-service').value;
+            const sector = document.getElementById('form-sector').value;
+            const details = document.getElementById('form-details').value;
+
+            const text = `Hola Plaguicyc ST, mi nombre es *${name}*.%0A%0AQuisiera cotizar el servicio de *${service}* para un/a *${sector}*.%0A%0ADetalles adicionales: ${details || 'Sin detalles extra'}.%0A%0AMi número es: ${phone}. Quedo atento/a.`;
+            window.open(`https://wa.me/56932753621?text=${text}`, '_blank');
+        });
+
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+        revealElements.forEach(el => revealObserver.observe(el));
+    </script>
+</body>
+</html>

@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plaguicyc ST | Expertos Certificados en Control de Plagas y Sanitización</title>
+    <meta name="description" content="Control profesional de plagas, desinsectación, sanitización de estanques de agua y control ético de palomas con certificación SEREMI y SAG en Concepción y Talcahuano.">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Plaguicyc ST | Expertos Certificados en Control de Plagas">
+    <meta property="og:description" content="Control profesional de plagas, sanitización de estanques de agua y control ético de palomas en Concepción y Talcahuano. Certificados por SEREMI de Salud y el SAG.">
+    <meta property="og:url" content="https://plaguicyc-st-87oer9c.gamma.site/">
+    <meta property="og:image" content="https://scontent.fccp1-1.fna.fbcdn.net/v/t39.30808-1/283572386_152393100679928_2119544386534160940_n.jpg">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Plaguicyc ST | Expertos Certificados en Control de Plagas">
+    <meta name="twitter:description" content="Control profesional de plagas, sanitización de estanques de agua y control ético de palomas en Concepción y Talcahuano. Certificados por SEREMI de Salud y el SAG.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="logo.png">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ocean: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            500: '#0ea5e9',
+                            600: '#0284c7',
+                            800: '#075985',
+                            900: '#0c4a6e',
+                            950: '#082f49',
+                        },
+                        cyan: {
+                            400: '#22d3ee',
+                            500: '#06b6d4',
+                            600: '#0891b2',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'blob': 'blob 7s infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-20px)' },
+                        },
+                        blob: {
+                            '0%': { transform: 'translate(0px, 0px) scale(1)' },
+                            '33%': { transform: 'translate(30px, -50px) scale(1.1)' },
+                            '66%': { transform: 'translate(-20px, 20px) scale(0.9)' },
+                            '100%': { transform: 'translate(0px, 0px) scale(1)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Google Fonts (Plus Jakarta Sans) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Styles for Custom Accents & Animations -->
+    <style>
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .glass-dark {
+            background: rgba(12, 74, 110, 0.7);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #0284c7 0%, #06b6d4 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .bento-card {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .bento-card:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+
+        /* Scroll-reveal animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f0f9ff; }
+        ::-webkit-scrollbar-thumb { background: #0ea5e9; border-radius: 100px; }
+        ::-webkit-scrollbar-thumb:hover { background: #0284c7; }
+
+        #mobile-menu {
+            transition: max-height 0.4s ease-in-out, opacity 0.3s ease-in-out;
+            overflow: hidden;
+        }
+    </style>
+
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "PestControlService",
+      "name": "Plaguicyc ST",
+      "description": "Con más de 15 años de experiencia, Plaguicyc ST ofrece servicios profesionales de control de plagas, desinsectación de cucarachas, sanitización de estanques de agua potable y control de palomas certificado por el SAG y la SEREMI de Salud en la Región del Biobío.",
+      "image": "https://scontent.fccp1-1.fna.fbcdn.net/v/t39.30808-1/283572386_152393100679928_2119544386534160940_n.jpg",
+      "telephone": "+56932753621",
+      "url": "https://plaguicyc-st-87oer9c.gamma.site/",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Asturias 1726",
+        "addressLocality": "Talcahuano",
+        "addressRegion": "Región del Biobío",
+        "addressCountry": "CL"
+      }
+    }
+    </script>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans antialiased selection:bg-cyan-500 selection:text-white">
+
+    <!-- Header / Navegación Transparente -->
+    <header class="fixed w-full top-0 z-50 glass-panel shadow-sm transition-all duration-300" id="main-header">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-3 group">
+                <img class="h-12 w-auto object-contain rounded-lg transition-transform group-hover:scale-105" src="logo.png" alt="Plaguicyc ST Logo">
+                <div class="hidden sm:block">
+                    <span class="text-xl font-extrabold tracking-tight text-ocean-950 block">PLAGUICYC <span class="text-cyan-600">ST</span></span>
+                    <span class="text-[9px] uppercase tracking-widest text-ocean-600 font-bold block">Higiene Ambiental Profesional</span>
+                </div>
+            </a>
+
+            <!-- Navegación Escritorio -->
+            <nav class="hidden md:flex items-center gap-8 text-sm font-bold text-ocean-900">
+                <a href="index.html" class="text-cyan-600">Inicio</a>
+                <a href="quienes_somos.html" class="hover:text-cyan-600 transition-colors">Nosotros</a>
+                <a href="index.html#servicios" class="hover:text-cyan-600 transition-colors">Servicios</a>
+                <a href="contacto.html" class="hover:text-cyan-600 transition-colors">Contacto</a>
+                <a href="index.html#cotizar" class="bg-ocean-900 hover:bg-ocean-800 text-white px-6 py-2.5 rounded-full shadow-lg transition-all hover:-translate-y-0.5">Cotizar Ahora</a>
+            </nav>
+
+            <!-- Menú Móvil Botón -->
+            <button id="mobile-menu-btn" class="md:hidden p-2 text-ocean-900 focus:outline-none" aria-label="Abrir Menú">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" id="menu-icon-open">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+                <svg class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24" id="menu-icon-close">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Menú Móvil -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 px-4 py-4 shadow-xl absolute w-full left-0">
+            <div class="flex flex-col space-y-2">
+                <a href="index.html" class="p-3 rounded-lg text-cyan-600 bg-cyan-50 font-bold">Inicio</a>
+                <a href="quienes_somos.html" class="p-3 rounded-lg text-ocean-900 font-bold hover:bg-gray-50">Nosotros</a>
+                <a href="index.html#servicios" class="p-3 rounded-lg text-ocean-900 font-bold hover:bg-gray-50">Servicios</a>
+                <a href="contacto.html" class="p-3 rounded-lg text-ocean-900 font-bold hover:bg-gray-50">Contacto</a>
+                <a href="index.html#cotizar" class="mt-4 text-center bg-ocean-900 text-white p-3 rounded-xl font-bold shadow-md">Cotizar Ahora</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section (Full Video Background) -->
+    <section class="relative min-h-screen flex items-start md:items-center justify-center pt-24 md:pt-20 overflow-hidden">
+        <!-- Video Background -->
+        <div class="absolute inset-0 w-full h-full z-0">
+            <video id="hero-video" class="w-full h-full object-cover" autoplay loop muted playsinline></video>
+            <!-- Overlay oscuro azulado -->
+            <div class="absolute inset-0 bg-ocean-950/70 mix-blend-multiply"></div>
+        </div>
+        <script>
+            // Asignar el video correcto dependiendo del dispositivo (Mobile vs Desktop)
+            const heroVideo = document.getElementById('hero-video');
+            if (window.innerWidth < 768) {
+                heroVideo.src = "video-1164102260113930.mp4";
+            } else {
+                heroVideo.src = "Pest_control_worker_spraying_house_202605251701 (1).mp4";
+            }
+        </script>
+
+        <!-- Contenido Hero (Glassmorphism) -->
+        <div class="relative z-10 max-w-5xl mx-auto px-4 w-full flex flex-col items-center text-center mt-4 md:mt-12">
+            <div class="glass-dark p-5 md:p-12 rounded-2xl md:rounded-3xl shadow-2xl max-w-4xl border border-white/20 backdrop-blur-xl md:animate-float">
+                <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cyan-500/20 text-cyan-300 text-[10px] md:text-xs font-bold border border-cyan-500/30 mb-3 md:mb-6 uppercase tracking-widest">
+                    <span class="w-1.5 h-1.5 md:w-2 md:h-2 rounded-full bg-cyan-400 animate-pulse"></span>
+                    Concepción y Talcahuano
+                </div>
+                
+                <h1 class="text-2xl sm:text-4xl md:text-6xl font-extrabold text-white leading-tight mb-3 md:mb-6">
+                    Estándar Clínico en <br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-400">Control de Plagas</span>
+                </h1>
+                
+                <p class="text-sm md:text-xl text-ocean-100 max-w-2xl mx-auto mb-5 md:mb-10 font-medium leading-relaxed">
+                    Soluciones definitivas de desinsectación, exclusión de aves y sanitización de aguas. +15 años de experiencia y doble certificación.
+                </p>
+
+                <div class="flex flex-col sm:flex-row justify-center gap-3 md:gap-4">
+                    <a href="#cotizar" class="px-6 py-3 md:px-8 md:py-4 rounded-full bg-cyan-500 hover:bg-cyan-400 text-ocean-950 font-bold text-sm md:text-lg transition-all hover:scale-105 shadow-[0_0_20px_rgba(6,182,212,0.4)]">
+                        Solicitar Presupuesto
+                    </a>
+                    <a href="https://wa.me/56932753621" target="_blank" class="px-6 py-3 md:px-8 md:py-4 rounded-full bg-white/10 hover:bg-white/20 text-white border border-white/30 font-bold text-sm md:text-lg transition-all flex items-center justify-center gap-2 backdrop-blur-sm">
+                        <svg class="w-4 h-4 md:w-5 md:h-5 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.457L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.963C16.588 1.981 14.117.957 11.53.957c-5.44 0-9.863 4.37-9.868 9.8-.001 1.838.501 3.596 1.452 5.163l-.951 3.474 3.57-.928zm10.74-6.611c-.296-.147-1.747-.852-2.019-.95-.27-.099-.468-.147-.666.148-.198.295-.765.95-.937 1.147-.173.196-.346.22-.642.072-1.216-.607-2.003-1.077-2.795-2.414-.2-.343.2-.319.574-1.058.062-.124.03-.233-.014-.331-.045-.099-.468-1.117-.642-1.523-.17-.407-.354-.35-.468-.35-.12-.007-.27-.01-.42-.01-.15 0-.395.056-.602.28-.206.224-.788.759-.788 1.85s.803 2.146.915 2.293c.112.147 1.58 2.383 3.828 3.334 1.32.56 1.957.653 2.655.55.433-.064 1.353-.544 1.545-1.066.192-.52.192-.966.135-1.06-.057-.095-.21-.148-.506-.296z"/></svg>
+                        WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll indicator -->
+        <div class="absolute bottom-6 md:bottom-10 left-1/2 transform -translate-x-1/2 flex flex-col items-center animate-bounce z-10 text-white/50">
+            <span class="text-[10px] md:text-xs uppercase tracking-widest mb-1 md:mb-2 font-bold">Explorar</span>
+            <svg class="w-5 h-5 md:w-6 md:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+        </div>
+    </section>
+
+    <!-- Trust / Badges Section -->
+    <section class="py-16 bg-white relative z-20 -mt-6 rounded-t-[3rem] shadow-[0_-20px_40px_rgba(0,0,0,0.1)]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center divide-y md:divide-y-0 md:divide-x divide-gray-100">
+                <div class="p-4 reveal">
+                    <div class="w-16 h-16 mx-auto bg-ocean-50 rounded-2xl flex items-center justify-center mb-4 text-cyan-600">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-ocean-900 mb-2">Resolución SEREMI</h3>
+                    <p class="text-gray-500 text-sm">Empresa autorizada y certificada sanitariamente para operar legalmente.</p>
+                </div>
+                <div class="p-4 pt-8 md:pt-4 reveal">
+                    <div class="w-16 h-16 mx-auto bg-ocean-50 rounded-2xl flex items-center justify-center mb-4 text-cyan-600">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-ocean-900 mb-2">+15 Años Experiencia</h3>
+                    <p class="text-gray-500 text-sm">Larga trayectoria garantizando resultados en la Región del Biobío.</p>
+                </div>
+                <div class="p-4 pt-8 md:pt-4 reveal">
+                    <div class="w-16 h-16 mx-auto bg-ocean-50 rounded-2xl flex items-center justify-center mb-4 text-cyan-600">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-ocean-900 mb-2">Habilitación SAG</h3>
+                    <p class="text-gray-500 text-sm">Control ético y manejo de aves cumpliendo normativas nacionales.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios (Bento Grid) -->
+    <section id="servicios" class="py-24 bg-gray-50 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <span class="text-sm font-bold tracking-widest text-cyan-600 uppercase">Especialidades</span>
+                <h2 class="text-3xl md:text-5xl font-extrabold text-ocean-950 mt-3 mb-6">Nuestras Soluciones</h2>
+                <p class="text-lg text-gray-600">Metodologías avanzadas para la erradicación y prevención, adaptadas a residencias, comercio e industria.</p>
+            </div>
+
+            <!-- Bento Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 auto-rows-[minmax(250px,auto)]">
+                
+                <!-- Card 1: Desinsectación (Large) -->
+                <div class="bento-card md:col-span-2 bg-white rounded-3xl p-8 border border-gray-100 shadow-sm relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-8 opacity-10 group-hover:opacity-20 transition-opacity">
+                        <svg class="w-32 h-32 text-ocean-900" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+                    </div>
+                    <span class="inline-block px-3 py-1 bg-ocean-50 text-ocean-700 font-bold text-xs rounded-full mb-4">Certificación SEREMI</span>
+                    <h3 class="text-2xl font-bold text-ocean-950 mb-4">Control de Plagas General</h3>
+                    <p class="text-gray-600 mb-6 relative z-10 max-w-md">Desinsectación de plagas rastreras y voladoras con productos ISP ecológicos. Sanitización integral para patentes comerciales y hogares.</p>
+                    <ul class="space-y-2 mb-6 relative z-10 text-sm font-medium text-ocean-800">
+                        <li class="flex items-center gap-2"><span class="text-cyan-500">✓</span> Eliminación de termitas y hormigas</li>
+                        <li class="flex items-center gap-2"><span class="text-cyan-500">✓</span> Seguro para mascotas y niños</li>
+                    </ul>
+                </div>
+
+                <!-- Card 2: Cucarachas -->
+                <div class="bento-card bg-ocean-900 rounded-3xl p-8 border border-ocean-800 shadow-sm text-white relative overflow-hidden">
+                    <div class="absolute -right-10 -bottom-10 w-40 h-40 bg-cyan-500 rounded-full blur-3xl opacity-20"></div>
+                    <h3 class="text-xl font-bold mb-4">Control de Cucarachas</h3>
+                    <p class="text-ocean-100 text-sm mb-6">Tratamientos focalizados con geles de atracción de última generación. Efecto multiplicador sin necesidad de desalojar.</p>
+                    <a href="#cotizar" class="inline-block text-sm font-bold text-cyan-400 hover:text-cyan-300">Solicitar servicio →</a>
+                </div>
+
+                <!-- Card 3: Palomas SAG -->
+                <div class="bento-card bg-white rounded-3xl p-8 border border-gray-100 shadow-sm">
+                    <span class="inline-block px-3 py-1 bg-gray-100 text-gray-600 font-bold text-xs rounded-full mb-4">Ley de Caza</span>
+                    <h3 class="text-xl font-bold text-ocean-950 mb-4">Control de Palomas (SAG)</h3>
+                    <p class="text-gray-600 text-sm">Sistemas éticos y disuasivos no letales. Protegemos el patrimonio arquitectónico de la corrosión y erradicamos focos de ácaros.</p>
+                </div>
+
+                <!-- Card 4: Redes -->
+                <div class="bento-card bg-white rounded-3xl p-8 border border-gray-100 shadow-sm">
+                    <h3 class="text-xl font-bold text-ocean-950 mb-4">Redes Antipalomas</h3>
+                    <p class="text-gray-600 text-sm">Instalación de mallas HDPE con protección UV. Solución física permanente, estética y 100% efectiva para balcones y logias.</p>
+                </div>
+
+                <!-- Card 5: Estanques -->
+                <div class="bento-card bg-gradient-to-br from-cyan-50 to-white rounded-3xl p-8 border border-cyan-100 shadow-sm">
+                    <h3 class="text-xl font-bold text-ocean-950 mb-4">Sanitización de Estanques</h3>
+                    <p class="text-gray-600 text-sm">Lavado y desinfección de estanques de agua potable. Cumplimiento normativo semestral para edificios y condominios.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Cotizador Section -->
+    <section id="cotizar" class="py-24 bg-ocean-950 relative overflow-hidden">
+        <!-- Decoración de fondo -->
+        <div class="absolute top-0 left-0 w-full h-full overflow-hidden z-0">
+            <div class="absolute -top-[20%] -left-[10%] w-[50%] h-[50%] bg-ocean-800 rounded-full blur-[120px] opacity-50"></div>
+            <div class="absolute top-[60%] -right-[10%] w-[40%] h-[60%] bg-cyan-900 rounded-full blur-[100px] opacity-40"></div>
+        </div>
+
+        <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row gap-16 items-center">
+            
+            <div class="lg:w-5/12 text-white space-y-6 reveal">
+                <span class="text-cyan-400 font-bold tracking-widest uppercase text-sm">Atención Rápida</span>
+                <h2 class="text-4xl md:text-5xl font-extrabold leading-tight">Obtén tu presupuesto hoy</h2>
+                <p class="text-ocean-200 text-lg">Completa el formulario y te enviaremos una propuesta detallada directamente a tu WhatsApp en minutos.</p>
+                
+                <div class="pt-8 border-t border-white/10 space-y-4">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center border border-white/20">
+                            <svg class="w-6 h-6 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                        </div>
+                        <div>
+                            <p class="text-sm text-ocean-300">Llámanos directo</p>
+                            <p class="text-xl font-bold">+56 9 3275 3621</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="lg:w-7/12 w-full reveal">
+                <form id="quote-form" class="glass-panel p-8 md:p-10 rounded-3xl shadow-2xl space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="space-y-2">
+                            <label class="text-sm font-bold text-ocean-900 block">Nombre / Empresa</label>
+                            <input type="text" id="form-name" required class="w-full bg-white/50 border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-cyan-500 transition-all" placeholder="Ej: Condominio Las Camelias">
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-sm font-bold text-ocean-900 block">WhatsApp</label>
+                            <input type="tel" id="form-phone" required class="w-full bg-white/50 border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-cyan-500 transition-all" placeholder="+56 9...">
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-sm font-bold text-ocean-900 block">Servicio Necesario</label>
+                            <select id="form-service" required class="w-full bg-white/50 border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-cyan-500 transition-all text-gray-700">
+                                <option value="Desinsectación General">Desinsectación General</option>
+                                <option value="Control de Cucarachas">Control de Cucarachas</option>
+                                <option value="Control de Palomas">Control de Palomas</option>
+                                <option value="Redes Antipalomas">Redes Antipalomas</option>
+                                <option value="Sanitización Estanques">Sanitización Estanques</option>
+                            </select>
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-sm font-bold text-ocean-900 block">Tipo de Recinto</label>
+                            <select id="form-sector" required class="w-full bg-white/50 border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-cyan-500 transition-all text-gray-700">
+                                <option value="Casa Habitacional">Casa Habitacional</option>
+                                <option value="Condominio">Condominio / Edificio</option>
+                                <option value="Comercio">Comercio / Restaurante</option>
+                                <option value="Industria">Industrial / Bodega</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="space-y-2">
+                        <label class="text-sm font-bold text-ocean-900 block">Detalles (Opcional)</label>
+                        <textarea id="form-details" rows="3" class="w-full bg-white/50 border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-cyan-500 transition-all" placeholder="Metros cuadrados, nivel de urgencia..."></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-ocean-900 hover:bg-ocean-800 text-white font-bold py-4 rounded-xl shadow-lg hover:shadow-xl transition-all transform active:scale-[0.98]">
+                        Enviar y Hablar por WhatsApp
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQs Simplificado -->
+    <section id="faqs" class="py-24 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-3xl font-extrabold text-ocean-950">Dudas Frecuentes</h2>
+            </div>
+            <div class="space-y-4">
+                <div class="border border-gray-100 rounded-2xl p-6 hover:shadow-md transition-shadow">
+                    <h3 class="font-bold text-ocean-900 mb-2">¿Están certificados por la SEREMI?</h3>
+                    <p class="text-gray-600 text-sm">Sí, contamos con Resolución Sanitaria vigente para operar y entregar certificados válidos ante fiscalizaciones.</p>
+                </div>
+                <div class="border border-gray-100 rounded-2xl p-6 hover:shadow-md transition-shadow">
+                    <h3 class="font-bold text-ocean-900 mb-2">¿Los productos son seguros para mascotas?</h3>
+                    <p class="text-gray-600 text-sm">Absolutamente. Utilizamos químicos certificados por el ISP, requiriendo solo 2 a 3 horas de ventilación antes de reingresar.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-ocean-950 border-t border-white/10 text-ocean-300 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                <div>
+                    <span class="text-xl font-extrabold text-white">PLAGUICYC <span class="text-cyan-500">ST</span></span>
+                    <p class="text-sm mt-2">Expertos en Higiene Ambiental. Concepción y Talcahuano.</p>
+                </div>
+                <div class="text-sm">
+                    &copy; 2026 Plaguicyc ST. Todos los derechos reservados.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Formulario a WhatsApp
+        document.getElementById('quote-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('form-name').value;
+            const phone = document.getElementById('form-phone').value;
+            const service = document.getElementById('form-service').value;
+            const sector = document.getElementById('form-sector').value;
+            const details = document.getElementById('form-details').value;
+
+            const text = `Hola Plaguicyc ST, mi nombre es *${name}*.%0A%0AQuisiera cotizar el servicio de *${service}* para un/a *${sector}*.%0A%0ADetalles adicionales: ${details || 'Sin detalles extra'}.%0A%0AMi número es: ${phone}. Quedo atento/a.`;
+            window.open(`https://wa.me/56932753621?text=${text}`, '_blank');
+        });
+
+        // Animación de Scroll
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealOptions = { threshold: 0.1, rootMargin: "0px 0px -50px 0px" };
+        const revealObserver = new IntersectionObserver(function(entries, observer) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, revealOptions);
+        revealElements.forEach(el => revealObserver.observe(el));
+
+        // Menú Móvil
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        const iconOpen = document.getElementById('menu-icon-open');
+        const iconClose = document.getElementById('menu-icon-close');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+            iconOpen.classList.toggle('hidden');
+            iconClose.classList.toggle('hidden');
+        });
+
+        // Header Background on Scroll
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('main-header');
+            if (window.scrollY > 20) {
+                header.classList.add('bg-white/90');
+                header.classList.remove('bg-white/0');
+            } else {
+                header.classList.add('bg-white/0');
+                header.classList.remove('bg-white/90');
+            }
+        });
+    </script>
+</body>
+</html>
